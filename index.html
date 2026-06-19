@@ -1,0 +1,1301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Distribuidora de Muebles Rosaleda</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<!-- HEADER NEGRO -->
+<header class="header">
+    <div class="menu" onclick="abrirMenu()">☰</div>
+	<img src="img/fondo muebles.jpeg" alt="logo" class="logo">
+    <div class="carrito" onclick="abrirCarrito()">🛒 
+	<span id="contador">0</span></div>
+</header>
+
+<!-- MENÚ LATERAL -->
+<div id="menuLateral" class="menu-lateral">
+
+    <span class="cerrar-menu" onclick="abrirMenu()">✖</span>
+
+    <a href="#" onclick="mostrarTodo()">🏠 Inicio</a>
+
+    <a href="#" onclick="filtrarCategoria('barberia')">
+        👨🏻‍🦼‍➡️ Sillones de Barbería
+    </a>
+	
+	<a href="#" onclick="filtrarCategoria('niño')">
+        👨🏻‍🦼‍➡️ Sillones de Niño
+    </a>
+
+    <a href="#" onclick="filtrarCategoria('spa')">
+        🧖 Spa
+    </a>
+
+    <a href="#" onclick="filtrarCategoria('corte')">
+        ✂️ Sillones de Corte
+    </a>
+
+    <a href="#" onclick="filtrarCategoria('manicurista')">
+        💅 Manicurista
+    </a>
+
+    <a href="#" onclick="filtrarCategoria('vaporizadores')">
+        🧴 Vaporizadores
+    </a>
+
+    <a href="#" onclick="filtrarCategoria('auxiliares')">
+        🛒 Auxiliares
+    </a>
+	
+	<a href="#" onclick="filtrarCategoria('lavacabezas')">
+        💆🏻‍♀️ Lavacabezas
+    </a>
+	
+	<a href="#" onclick="filtrarCategoria('camillas')">
+        🛏️ Camillas
+    </a>
+	
+	<a href="#" onclick="filtrarCategoria('caramelos')">
+        💈 Caramelos
+    </a>
+	
+	<a href="#" onclick="filtrarCategoria('lamparas')">
+        🔦 Lamparas
+    </a>
+	
+	<a href="#" onclick="filtrarCategoria('tocadores')">
+        🪞 Tocadores 
+    </a>
+	
+	<a href="#" onclick="filtrarCategoria('recepciones')">
+        👩🏻‍🏫 Recepciones 
+    </a>
+	
+	<a href="#" onclick="filtrarCategoria('pieceras')">
+        👣 Pieceras
+    </a>
+	
+	<a href="#" onclick="filtrarCategoria('aumentos')">
+        👝 Aumentos
+    </a>
+
+</div>
+
+<!-- PRODUCTOS -->
+<h2 id="carrito">Carrito</h2>
+<u1 id="lista-carrito"></u1>
+<p id="total"></p>
+<div class="productos">
+
+    <div class="producto barberia">
+        <img src="img/sillon.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>Sillon Glandiaor Negro c/Dorado</h3>
+        <h3>Codigo:300874</h3>
+        <div class="envio">Envío:150 </div>
+
+        <p class="precio">$14,000 <span>$15,000</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐☆</div>
+
+        <button onclick="agregarCarrito('Sillon Glandiaor Negro c/Dorado',14000)">Agregar</button>
+    </div>
+
+    <div class="producto barberia">
+        <img src="img/sillon negro.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>Sillon Vintaje Negro</h3>
+		<h3>Codigo:300262</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$11,920 <span>$13,000</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('Sillon Vintaje Negro',11920)">Agregar</button>
+    </div>
+	
+	<div class="producto barberia">
+        <img src="img/sillon caramelo.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>Sillon Master Caramelo</h3>
+		<h3>Codigo:90061</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$4,300 <span>$5,000</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('Sillon Master Caramelo',4300)">Agregar</button>
+    </div>
+	
+	<div class="producto barberia">
+        <img src="img/sillonlineascaramelo.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>Sillon Master Lineas Caramelo</h3>
+		<h3>Codigo:90061</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$4,300 <span>$5,000</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('Sillon Master Caramelo',4300)">Agregar</button>
+    </div>
+	
+	<div class="producto barberia">
+        <img src="img/sillonboos.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLON BOOS</h3>
+		<h3>Codigo:90053</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$7,500 <span>$8000</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('Lavacabezas',7500)">Agregar</button>
+    </div>
+
+    <div id="productos" class="producto">
+        <img src="img/sillaroja.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>Silla Roja</h3>
+		<h3>Codigo:90529052</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$950 <span>$1000</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('Silla Roja',950)">Agregar</button>
+    </div>
+	
+	<div class="producto tocadores">
+        <img src="img/marco.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>Marco</h3>
+		<h3>Codigo:961148</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$2,550 <span>3,000</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('Marco',2550)">Agregar</button>
+    </div>
+	
+	<div class="producto barberia">
+        <img src="img/silloncafebotones.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>Sillon Barbero Botones Negro/Cafe</h3>
+		<h3>Codigo:90062</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$4,100 <span>5,000</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('Sillon Barbero Botones Negro/Cafe',4100)">Agregar</button>
+    </div>
+	
+	<div class="producto barberia">
+        <img src="img/silloninfinitynd.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLONINFINITY NEGRO DORADO</h3>
+		<h3>Codigo:95117</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$3,800 <span>4,000</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILLONINFINITY NEGRO DORADO',3800)">Agregar</button>
+    </div>
+	
+	<div class="producto barberia">
+        <img src="img/silloninfinitynegro.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLONINFINITY NEGRO</h3>
+		<h3>Codigo:95117</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$3,800 <span>4,000</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILLONINFINITY NEGRO',3800)">Agregar</button>
+    </div>
+	
+	<div class="producto carte">
+        <img src="img/sillonisabela.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLON ISABELA NEGRO</h3>
+		<h3>Codigo:300263</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$6,300 <span>7,000</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILLON ISABELANEGRO',6300)">Agregar</button>
+    </div>
+	
+	<div class="producto niño">
+        <img src="img/sillaconcha.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLA CONCHA INFANTILNEGRO</h3>
+		<h3>Codigo:9000052</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$2,180 <span>2,500</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILLA CONCHA INFANTILNEGRO',2180)">Agregar</button>
+    </div>
+	
+	<div class="producto niño">
+        <img src="img/sillacafe.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLA CONCHA CAFE</h3>
+		<h3>Codigo:901052</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$2,180 <span>2,500</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILLA CONCHA INFANTILNEGRO',2180)">Agregar</button>
+    </div>
+	
+	<div class="producto niño">
+        <img src="img/sillaplieges.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLA PLIEGUES INFANTIL</h3>
+		<h3>Codigo:9000052</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$2,180 <span>2,500</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILLA PLIEGUES INFANTIL',2180)">Agregar</button>
+    </div>
+	
+	<div class="producto niño">
+        <img src="img/sillaconcharoja.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLA CONCHA ROJA INFANTIL</h3>
+		<h3>Codigo:9000052</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$2,180 <span>2,500</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILLA CONCHA ROJA INFANTIL',2180)">Agregar</button>
+    </div>
+	
+	<div class="producto corte">
+        <img src="img/sillonmajorosa.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLON  MAJO ROSA</h3>
+		<h3>Codigo:300286</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$5,000 <span>5,300</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILLON  MAJO ROSA',5000)">Agregar</button>
+    </div>
+	
+	<div class="producto corte">
+        <img src="img/sillonmajonegro.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILON MAJO NEGRO</h3>
+		<h3>Codigo:300286</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$5,000 <span>5,300</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILON MAJO NEGRO',5000)">Agregar</button>
+    </div>
+	
+	<div class="producto corte">
+        <img src="img/silloncampa.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLON CAPITONEADO NEGRO</h3>
+		<h3>Codigo:300286</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$5,000 <span>5,300</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILLON CAPITONEADO NEGRO',5000)">Agregar</button>
+    </div>
+	
+	<div class="producto corte">
+        <img src="img/sillonoski.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLON OSKI NEGRO DORADO</h3>
+		<h3>Codigo:95118</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$4,750 <span>5,000</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILLON OSKI NEGRO DORADO',4750)">Agregar</button>
+    </div>
+	
+	<div class="producto corte">
+        <img src="img/sillonelegante.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLON GIRATORIO CON BASE HIDRAULICA</h3>
+		<h3>Codigo:300264</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$7,000 <span>7,300</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILLON GIRATORIO CON BASE HIDRAULICA',7000)">Agregar</button>
+    </div>
+	
+	<div class="producto corte">
+        <img src="img/silladorada.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLON RECLINATORIO NEGRO DORADO</h3>
+		<h3>Codigo:300264</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$5,500 <span>5,800</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILLON RECLINATORIO NEGRO DORADO',5500)">Agregar</button>
+    </div>
+	
+	<div class="producto manicurista">
+        <img src="img/sillablanca.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLA NEUMATICA BLANCA</h3>
+		<h3>Codigo:90071</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$1,750 <span>1,800</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILLA NEUMATICA BLANCA',1750)">Agregar</button>
+    </div>
+	
+	<div class="producto manicurista">
+        <img src="img/sillaneumatica.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLA NEUMATICA NEGRA</h3>
+		<h3>Codigo:76284</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$1,390 <span>1,400</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILLA NEUMATICA BLANCA',1390)">Agregar</button>
+    </div>
+	
+	<div class="producto camillas">
+        <img src="img/camarobusnegra.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>CAMA ROBUST NEGRA</h3>
+		<h3>Codigo:71698</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$4,700 <span>4,900</span></p>
+ 
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('CAMA ROBUST NEGRA',4700)">Agregar</button>
+    </div>
+	
+	<div class="producto camillas">
+        <img src="img/camareblanca.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>CAMA ROBBLANCA</h3>
+		<h3>Codigo:71698</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$4,700 <span>4,900</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('CAMA ROBBLANCA',4700)">Agregar</button>
+    </div>
+	
+    <div class="producto camillas">
+        <img src="img/camportatil.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>CAMILLA PORTATIL ROSA</h3>
+		<h3>Codigo:90054</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$2,500 <span>2,900</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('CAMA ROBBLANCA',2500)">Agregar</button>
+    </div>
+	
+	<div class="producto camillas">
+        <img src="img/camillablanca.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>CAMILLA PORTATIL BLANCA</h3>
+		<h3>Codigo:90054</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$2,500 <span>2,900</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('CAMILLA PORTATIL BLANCA',2500)">Agregar</button>
+    </div>
+	
+	<div class="producto tocadores">
+        <img src="img/tocadorled.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>TOCADOR LED</h3>
+		<h3>Codigo:951147</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$3,100 <span>3,400</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('TOCADOR LED',3100)">Agregar</button>
+    </div>
+	
+	<div class="producto caramelos">
+        <img src="img/caramelo1.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>CARAMELO LETMEX</h3>
+		<h3>Codigo:1900932</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$2,750 <span>2,900</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('CARAMELO LETMEX',2750)">Agregar</button>
+    </div>
+	
+	<div class="producto caramelos">
+        <img src="img/caramelo2.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>CARAMELO LETMEX</h3>
+		<h3>Codigo:1900932</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$2,750 <span>2,900</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('CARAMELO LETMEX',2750)">Agregar</button>
+    </div>
+	
+	<div class="producto caramelos">
+        <img src="img/caramelo3.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>CARAMELO LETMEX</h3>
+		<h3>Codigo:90063</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$3,350 <span>3,500</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('CARAMELO LETMEX',3350)">Agregar</button>
+    </div>
+	
+	<div class="producto manicurista">
+        <img src="img/mesavintaje.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>MESA VINTAGE ROSA</h3>
+		<h3>Codigo:600312</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$6,750 <span>6,900</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('MESA VINTAGE ROSA',6750)">Agregar</button>
+    </div>
+	
+	<div class="producto auxiliares">
+        <img src="img/auxiliar5ch.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>AUXILIAR 5 CHAROLAS</h3>
+		<h3>Codigo:600147</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$990 <span>1,100</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('AUXILIAR 5 CHAROLAS',990)">Agregar</button>
+    </div>
+	
+		<div class="producto barberia">
+        <img src="img/estacionbarber.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>ESTACION BARBERO</h3>
+		<h3>Codigo:300290</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$11,000 <span>11,200</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('ESTACION BARBERO',11000)">Agregar</button>
+    </div>
+	
+	<div class="producto recepciones">
+        <img src="img/recepcionled.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>RECEPCION LED</h3>
+		<h3>Codigo:300292</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$8,350 <span>8,450</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('RECEPCION LED',8350)">Agregar</button>
+    </div>
+	
+	<div class="producto spa">
+        <img src="img/spareygris.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SPA REY GRIS</h3>
+		<h3>Codigo:300294</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$9,600 <span>9,750</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SPA REY GRIS',9600)">Agregar</button>
+    </div>
+	
+	<div id="productos" class="producto">
+        <img src="img/equipotokio.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>EQUIPO TOKIO</h3>
+		<h3>Codigo:300295</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$18,000 <span>18,200</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('EQUIPO TOKIO',18000)">Agregar</button>
+    </div>
+	
+	<div class="producto lavacabezas">
+        <img src="img/labacabezas.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>LAVACABEZAS TOKIO NEGRO/CAFÉ</h3>
+		<h3>Codigo:90064</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$2,850 <span>2,900</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('LAVACABEZAS TOKIO NEGRO/CAFÉ',2850)">Agregar</button>
+    </div>
+	
+	<div class="producto manicurista">
+        <img src="img/mesamanicure.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>MESA DE  MANICURA CONFORT NEGRO C/DORADO</h3>
+		<h3>Codigo:90016</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$5,700 <span>5,900</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('MESA DE  MANICURA CONFORT NEGRO C/DORADO',5700)">Agregar</button>
+    </div>
+	
+	<div class="producto tocadores">
+        <img src="img/tocadorhow.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>TOCADOR HOLLYWOOD</h3>
+		<h3>Codigo:300261</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$3,220 <span>4,300</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('TOCADOR HOLLYWOOD',3220)">Agregar</button>
+    </div>
+	
+	<div class="producto lavacabezas">
+        <img src="img/lavabojohn.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>LAVABO JOHN NEGRO NEGRO</h3>
+		<h3>Codigo:90060</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$3,500 <span>4,000</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('LAVABO JOHN NEGRO NEGRO',3500)">Agregar</button>
+    </div>
+	
+	<div class="producto recepciones">
+        <img src="img/labacabezas.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>RECEPCION MAX</h3>
+		<h3>Codigo:300293</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$7,950 <span>8,100</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('RECEPCION MAX',7950)">Agregar</button>
+    </div>
+	
+	<div id="productos" class="producto">
+        <img src="img/equiporosa.jpeg"
+		o nclick="abrirImagen(this.src)">
+        <h3>EQUIPO ROSALEDA</h3>
+		<h3>Codigo:300875</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$30,500 <span>30,700</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('EQUIPO ROSALEDA',30500)">Agregar</button>
+    </div>
+	
+	<div class="producto auxiliar">
+        <img src="img/auxiliarnegrodorado.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>ROBOT BARBERO NEGRO C/ DORADO</h3>
+		<h3>Codigo:300259</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$2,755 <span>2,800</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('ROBOT BARBERO NEGRO C/ DORADO',2755)">Agregar</button>
+    </div>
+	
+	<div class="producto lavacabezas">
+        <img src="img/labacabezas.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>LAVACABEZAS AQUILES NEGRO/ CAFÉ</h3>
+		<h3>Codigo:90057</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$3,450 <span>3,600</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('LAVACABEZAS AQUILES NEGRO/ CAFÉ',3450)">Agregar</button>
+    </div>
+	
+	<div class="producto lavacabezas">
+        <img src="img/lavabocretanogan.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>LAVABO CRETA NOGAN NEGRO</h3>
+		<h3>Codigo:90060</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$3,500 <span>3,600</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('LAVABO CRETA NOGAN NEGRO',3500)">Agregar</button>
+    </div>
+	
+	<div class="producto manicurista">
+        <img src="img/esmaltero.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>ESMALTERO BLANCO</h3>
+		<h3>Codigo:95111</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$3,500 <span>3,600</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('ESMALTERO BLANCO',3500)">Agregar</button>
+    </div>
+	
+	<div class="producto camillas">
+        <img src="img/camaparapestañas.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>CAMILLA PARA PESTAÑAS ROSA</h3>
+		<h3>Codigo:90032</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$5,450 <span>5,700</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('CAMILLA PARA PESTAÑAS ROSA',5450)">Agregar</button>
+    </div>
+	
+	<div id="productos" class="producto">
+        <img src="img/sillasespera.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>BANCA DE ESPERA NEGRA</h3>
+		<h3>Codigo:00036</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$6,300 <span>6,500</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('BANCA DE ESPERA NEGRA',6300)">Agregar</button>
+    </div>
+	
+	<div class="producto pieceras">
+        <img src="img/pieceracuadrada.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>PIECERA</h3>
+		<h3>Codigo:.59</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$530 <span>600</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('PIECERA',530)">Agregar</button>
+    </div>
+	
+	<div class="producto pieceras">
+        <img src="img/bancodepie.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>BANCO DE PEDICURE</h3>
+		<h3>Codigo:951149</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$850 <span>900</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('BANCO DE PEDICURE',850)">Agregar</button>
+    </div>
+	
+	<div class="producto manicurista">
+        <img src="img/mesarosablanco.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>MESA BLANCA C/ROSA</h3>
+		<h3>Codigo:953147</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$3,400 <span>3500</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('MESA BLANCA C/ROSA',3400)">Agregar</button>
+    </div>
+	
+	<div class="producto manicurista">
+        <img src="img/reposamanos.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>REPOSAMANOS DE COLORES</h3>
+		<h3>Codigo:99983</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$220 <span>250</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('REPOSAMANOS DE COLORES',220)">Agregar</button>
+    </div>
+	
+	<div class="producto auxiliares">
+        <img src="img/auxiliar3nv.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>AUXILIAR DE TRES NIVELES</h3>
+		<h3>Codigo:90079</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$1,150 <span>1250</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('AUXILIAR DE TRES NIVELES NEGRO',1150)">Agregar</button>
+    </div>
+	
+	<div class="producto auxiliares">
+        <img src="img/auxiliar2nv.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>AUXILIAR DOS NIVELES</h3>
+		<h3>Codigo:90078</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$890 <span>1000</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('AUXILIAR DE TRES NIVELES NEGRO',890)">Agregar</button>
+    </div>
+	
+	<div class="producto manicurista">
+        <img src="img/sillonrosa.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLON ROSA</h3>
+		<h3>Codigo:90087</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$2,000 <span>2300</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILLON ROSA',2000)">Agregar</button>
+    </div>
+	
+	<div class="producto pieceras">
+        <img src="img/piesera.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>PIECERA</h3>
+		<h3>Codigo:piecera</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$400 <span>500</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('PIECERA',400)">Agregar</button>
+    </div>
+	
+	<div class="producto manicurista">
+        <img src="img/sillonnegro.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLON NEGRO</h3>
+		<h3>Codigo:90087</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$2,000 <span>2300</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILLON NEGRO',2000)">Agregar</button>
+    </div>
+	
+	<div class="producto vaporizadores">
+        <img src="img/vaporizador.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>VAPORIZADOR PARA EL CABELLO</h3>
+		<h3>Codigo:9001313</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$9,500 <span>9800</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('VAPORIZADOR PARA EL CABELLO',9500)">Agregar</button>
+    </div>
+	
+	<div class="producto aumentos">
+        <img src="img/aumento.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>COJIN O AUMENTO</h3>
+		<h3>Codigo:90056</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$450 <span>500</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('COJIN O AUMENTO',450)">Agregar</button>
+    </div>
+	
+	<div class="producto auxiliares">
+        <img src="img/auxiliarcuadrado.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>AUXILIAR CUADRADO</h3>
+		<h3>Codigo:90082</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$1,050 <span>1100</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('AUXILIAR CUADRADO',1050)">Agregar</button>
+    </div>
+	
+	<div class="producto auxiliares">
+        <img src="img/auxiliarspa1.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>AUXILIAR SPA 1</h3>
+		<h3>Codigo:64643</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$3,200 <span>3300</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('AUXILIAR SPA 1',3200)">Agregar</button>
+    </div>
+	
+	<div class="producto auxiliares">
+        <img src="img/auxiliarspa2.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>AUXILIAR SPA</h3>
+		<h3>Codigo:64643</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$3,200 <span>3300</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('AUXILIAR SPA',3200)">Agregar</button>
+    </div>
+	
+	<div class="producto vaporizadores">
+        <img src="img/vapogris.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>VAPORIZADOR GRIS</h3>
+		<h3>Codigo:905390953</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$5,500 <span>6000</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('VAPORIZADOR GRIS',5500)">Agregar</button>
+    </div>
+	
+	<div class="producto auxiliares">
+        <img src="img/auxiliarazul.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>AUXILIAR AZUL DOS DIVICIONES</h3>
+		<h3>Codigo:90091</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$2,250 <span>2500</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('AUXILIAR AZUL DOS DIVICIONES',2250)">Agregar</button>
+    </div>
+	
+	<div class="producto lavacabezas">
+        <img src="img/labavoceramica.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>LAVABO CERAMICA</h3>
+		<h3>Codigo:951150</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$9,850 <span>9900</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('LAVABO CERAMICA',9850)">Agregar</button>
+    </div>
+	
+	<div class="producto auxiliares">
+        <img src="img/auxiliarnegrodivicion.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>AUXILIAR ROBOT BABERO NOGAL,NEGRO CAFÉ</h3>
+		<h3>Codigo:90075</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$2,520 <span>2700</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('AUXILIAR ROBOT BABERO NOGAL,NEGRO CAFÉ',2520)">Agregar</button>
+    </div>
+	
+	<div class="producto auxiliares">
+        <img src="img/auxiliarcafedivicion.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>AUXILIAR ROBOT BABERO NOGAL,NEGRO CAFÉ</h3>
+		<h3>Codigo:90075</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$2,520 <span>2700</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('AUXILIAR ROBOT BABERO NOGAL,NEGRO CAFÉ',2520)">Agregar</button>
+    </div>
+	
+	<div class="producto auxiliares">
+        <img src="img/auxiliarfondomadera.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>AUXILIAR ROBOT CHAROLA NOGAL</h3>
+		<h3>Codigo:90075</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$2,520 <span>2700</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('AUXILIAR ROBOT CHAROLA NOGAL',2520)">Agregar</button>
+    </div>
+	
+	<div class="producto auxiliares">
+        <img src="img/auxiliarnegro.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>AUXILIAR ROBOT CHAROLA NEGRA</h3>
+		<h3>Codigo:90075</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$2,520 <span>2700</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('AUXILIAR ROBOT CHAROLA NOGAL',2520)">Agregar</button>
+    </div>
+	
+	<div class="producto tocadores">
+        <img src="img/mesablanca.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>MESA BLANCA CON 6 CAJONES</h3>
+		<h3>Codigo:90077</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$5,000 <span>6000</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('MESA BLANCA CON 6 CAJONES',5000)">Agregar</button>
+    </div>
+	
+	<div class="producto manicurista">
+        <img src="img/sillacorazongamusa.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLA FORMA CORAZON</h3>
+		<h3>Codigo:90052</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$1,400 <span>1500</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILLA FORMA CORAZON',1400)">Agregar</button>
+    </div>
+	
+	<div  class="producto manicurista">
+        <img src="img/sillacorazonpiel.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>SILLA FORMA CORAZON</h3>
+		<h3>Codigo:90052</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$1,400 <span>1650</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('SILLA FORMA CORAZON CAFE',1600)">Agregar</button>
+    </div>
+	
+	<div class="producto tocadores">
+        <img src="img/espejoredondo.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>ESPEJO REDODO</h3>
+		<h3>Codigo:90085</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$1,250 <span>1350</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('ESPEJO REDONDO',1250)">Agregar</button>
+    </div>
+	
+	<div class="producto lamparas">
+        <img src="img/lampararosa.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>LAMPARA PARA PESTAÑAS ROSA</h3>
+		<h3>Codigo:10312</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$950 <span>1000</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('LAMPARA PARA PESTAÑAS ROSA',950)">Agregar</button>
+    </div>
+	
+	<div class="producto lamparas">
+        <img src="img/lamparablanca.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>LAMPARA PARA PESTAÑAS BLANCA</h3>
+		<h3>Codigo:10312</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$950 <span>1000</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('LAMPARA PARA PESTAÑAS ROSA',950)">Agregar</button>
+    </div>
+	
+	<div class="producto lamparas">
+        <img src="img/lampararosa.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>LAMPARA PARA PESTAÑAS ROSA</h3>
+		<h3>Codigo:10313</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$1,345 <span>1400</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('LAMPARA PARA PESTAÑAS ROSA',1345)">Agregar</button>
+    </div>
+	
+	<div class="producto manicurista">
+        <img src="img/bancoredondonegro.jpeg"
+		onclick="abrirImagen(this.src)">
+        <h3>BANCO REDONDO NEGRO/GRIS</h3>
+		<h3>Codigo:300291</h3>
+		
+        <div class="envio">Envío Gratis</div>
+
+        <p class="precio">$1,350 <span>1400</span></p>
+
+        <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="agregarCarrito('BANCO REDONDO NEGRO/GRIS',1345)">Agregar</button>
+    </div>
+
+
+
+</div>
+
+<!-- WHATSAPP -->
+<a class="whatsapp" onclick="enviarWhatsApp()">
+    <img src="img/what.webp" width="50"> </a>
+<!-- MENU ABAJO -->
+<nav class="menu-abajo">
+    <a href="index.html">🏠 Inicio</a>
+    <a href="#productos">🛍️ Tienda</a>
+    <a href="#carrito">🛒 Carrito</a>
+</nav>
+
+<div id="visor" class="visor" onclick="cerrarImagen()">
+    <img id="img-grande">
+</div>
+<div id="ventana-carrito" class="modal">
+    <div class="contenido-carrito">
+        <h2>Tu carrito</h2>
+
+        <ul id="lista-carrito"></ul>
+        <p id="total"></p>
+
+        <button type="button" onclick="comprar()">
+Comprar
+</button>
+
+<button onclick="cerrarCarrito()">
+Cerrar
+</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
